@@ -1,0 +1,11 @@
+priority_rank,segment_id,country,risk_category,safety_score,primary_issue
+1,SEG_00796,PilotCountry_B,Critical,77.4,Posted limit (69 km/h) exceeds the safe survivable threshold (30 km/h) for the road users present here.
+2,SEG_00142,PilotCountry_A,Critical,72.3,Posted limit (57 km/h) exceeds the safe survivable threshold (30 km/h) for the road users present here.
+3,SEG_00417,PilotCountry_B,Critical,71.9,Posted limit (63 km/h) exceeds the safe survivable threshold (30 km/h) for the road users present here.
+4,SEG_00078,PilotCountry_B,Critical,71.0,Posted limit (45 km/h) exceeds the safe survivable threshold (30 km/h) for the road users present here.
+5,SEG_00794,PilotCountry_A,High,69.5,Posted limit (62 km/h) exceeds the safe survivable threshold (30 km/h) for the road users present here.
+6,SEG_00744,PilotCountry_B,High,68.0,Posted limit (60 km/h) exceeds the safe survivable threshold (30 km/h) for the road users present here.
+7,SEG_00196,PilotCountry_A,High,67.3,Posted limit (56 km/h) exceeds the safe survivable threshold (30 km/h) for the road users present here.
+8,SEG_00137,PilotCountry_A,High,66.9,Posted limit (39 km/h) exceeds the safe survivable threshold (30 km/h) for the road users present here.
+9,SEG_00734,PilotCountry_A,High,66.2,Posted limit (55 km/h) exceeds the safe survivable threshold (30 km/h) for the road users present here.
+10,SEG_00647,PilotCountry_A,High,66.1,Posted limit (63 km/h) exceeds the safe survivable threshold (30 km/h) for the road users present here.
